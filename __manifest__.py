@@ -1,0 +1,13 @@
+{
+    'name': 'Autoescuela',
+    'summary': 'Gestion de autoescuelas',
+    'description': 'Aplicacion para gestionar autoescuelas, profesores, alumnos y examenes',
+    'author': 'Hugo Monjas Navas y Javier Blanco Calleja',
+    'category': 'Autoescuela',
+    'version': '17.0.1.0.0',
+    'depends': ['base'],
+    'data': [],
+    'installable': True,
+    'application': True,
+    'license': 'LGPL-3',
+}
