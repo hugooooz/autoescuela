@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Vista de formulario -->
+    <record id="view_alumno_form" model="ir.ui.view">
+        <field name="name">autoescuela.alumno.form</field>
+        <field name="model">autoescuela.alumno</field>
+        <field name="arch" type="xml">
+            <form string="Alumno">
+                <sheet>
+                    <group>
+                        <group string="Informacion general">
+                            <field name="name"/>
+                            <field name="dni"/>
+                            <field name="domicilio"/>
+                            <field name="matricula"/>
+                            <field name="autoescuela_id"/>
+                            <field name="profesor_id"/>
+                        </group>
+
+                        <group string="Examenes">
+                            <field name="examen_ids"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Vista de lista -->
+    <record id="view_alumno_tree" model="ir.ui.view">
+        <field name="name">autoescuela.alumno.tree</field>
+        <field name="model">autoescuela.alumno</field>
+        <field name="arch" type="xml">
+            <tree string="Alumnos">
+                <field name="name"/>
+                <field name="dni"/>
+                <field name="domicilio"/>
+                <field name="matricula"/>
+                <field name="autoescuela_id"/>
+                <field name="profesor_id"/>
+                <field name="examen_ids"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Accion -->
+    <record id="action_alumno" model="ir.actions.act_window">
+        <field name="name">Alumnos</field>
+        <field name="res_model">autoescuela.alumno</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+</odoo>
