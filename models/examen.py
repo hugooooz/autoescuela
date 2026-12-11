@@ -66,3 +66,10 @@ class Examen(models.Model):
                 ) or 'Nuevo'
 
         return super().create(vals_list)
+
+    @api.depends('name', 'carnet')
+    def _compute_display_name(self):
+        for examen in self:
+            examen.display_name = (
+                f"Codigo Examen: {examen.name} - Carnet: {examen.carnet}"
+            )
