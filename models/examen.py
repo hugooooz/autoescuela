@@ -6,9 +6,9 @@ class Examen(models.Model):
     _description = 'Permite definir las caracteristicas de un examen'
 
     name = fields.Char(
-        string='Codigo',
+        string='Codigo del Examen',
         readonly=True,
-        default='Nuevo',
+        default='Autogenerado',
         copy=False
     )
 
@@ -60,10 +60,9 @@ class Examen(models.Model):
     @api.model_create_multi
     def create(self, vals_list):
         for vals in vals_list:
-            if vals.get('name', 'Nuevo') == 'Nuevo':
-                vals['name'] = self.env['ir.sequence'].next_by_code(
-                    'autoescuela.examen'
-                ) or 'Nuevo'
+            vals['name'] = self.env['ir.sequence'].next_by_code(
+                'autoescuela.examen'
+            ) or 'Autogenerado'
 
         return super().create(vals_list)
 
