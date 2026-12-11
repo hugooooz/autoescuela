@@ -11,6 +11,8 @@
         'security/autoescuela_security.xml',
         'security/ir.model.access.csv',
 
+        'data/autoescuela_sequence.xml',
+
         'views/autoescuela_autoescuela_view.xml',
         'views/autoescuela_alumno_view.xml',
         'views/autoescuela_profesor_view.xml',
