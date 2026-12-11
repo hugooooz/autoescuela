@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Categoria de la aplicacion -->
+    <record id="module_category_autoescuela" model="ir.module.category">
+        <field name="name">Autoescuela</field>
+        <field name="description">Gestion de autoescuelas</field>
+        <field name="sequence">10</field>
+    </record>
+
+    <!-- Grupo Gestor -->
+    <record id="group_autoescuela_gestor" model="res.groups">
+        <field name="name">Gestor</field>
+        <field name="category_id" ref="module_category_autoescuela"/>
+    </record>
+
+    <!-- Grupo Director -->
+    <record id="group_autoescuela_director" model="res.groups">
+        <field name="name">Director</field>
+        <field name="category_id" ref="module_category_autoescuela"/>
+        <field name="implied_ids"
+               eval="[(4, ref('group_autoescuela_gestor'))]"/>
+    </record>
+
+</odoo>

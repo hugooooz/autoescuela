@@ -6,7 +6,12 @@
     'category': 'Autoescuela',
     'version': '17.0.1.0.0',
     'depends': ['base'],
-    'data': [],
+
+    'data': [
+        'security/autoescuela_security.xml',
+        'security/ir.model.access.csv',
+    ],
+
     'installable': True,
     'application': True,
     'license': 'LGPL-3',
