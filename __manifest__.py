@@ -10,6 +10,13 @@
     'data': [
         'security/autoescuela_security.xml',
         'security/ir.model.access.csv',
+
+        'views/autoescuela_autoescuela_view.xml',
+        'views/autoescuela_alumno_view.xml',
+        'views/autoescuela_profesor_view.xml',
+        'views/autoescuela_examen_view.xml',
+
+        'views/autoescuela_menus.xml',
     ],
 
     'installable': True,

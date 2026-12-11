@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Menu principal -->
+    <menuitem id="menu_autoescuela_root"
+              name="Autoescuela"
+              sequence="10"
+              groups="group_autoescuela_gestor"
+              web_icon="autoescuela,static/description/icon.png"/>
+
+    <!-- Menu Autoescuelas -->
+    <menuitem id="menu_autoescuelas"
+              name="Autoescuelas"
+              parent="menu_autoescuela_root"
+              action="action_autoescuela"
+              sequence="10"/>
+
+    <!-- Menu Profesores -->
+    <menuitem id="menu_profesores"
+              name="Profesores"
+              parent="menu_autoescuela_root"
+              action="action_profesor"
+              sequence="20"/>
+
+    <!-- Menu Alumnos -->
+    <menuitem id="menu_alumnos"
+              name="Alumnos"
+              parent="menu_autoescuela_root"
+              action="action_alumno"
+              sequence="30"/>
+
+    <!-- Menu Examenes -->
+    <menuitem id="menu_examenes"
+              name="Exámenes por Alumno"
+              parent="menu_autoescuela_root"
+              action="action_examen"
+              sequence="40"/>
+
+</odoo>
