@@ -21,7 +21,7 @@
                         </group>
 
                         <group string="Autoescuelas asociadas">
-                            <field name="autoescuela_ids"/>
+                            <field name="autoescuela_ids" widget="many2many_tags"/>
                         </group>
                     </group>
                 </sheet>
@@ -43,7 +43,7 @@
                 <field name="carnet"/>
                 <field name="aprobado"/>
                 <field name="alumno_id"/>
-                <field name="autoescuela_ids"/>
+                <field name="autoescuela_ids" widget="many2many_tags"/>
             </tree>
         </field>
     </record>
