@@ -28,6 +28,14 @@ class Profesor(models.Model):
         string='Alumnos'
     )
 
+    _sql_constraints = [
+        (
+            'dni_unico',
+            'UNIQUE(dni)',
+            'Ya existe un profesor con ese DNI.'
+        )
+    ]
+
     @api.depends('incorporacion')
     def _calcular_antiguedad(self):
         hoy = fields.Date.today()
